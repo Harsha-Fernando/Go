@@ -3,7 +3,13 @@ package main
 import "fmt"
 
 func main() {
-	var name string = "Name";
-	age:=63;
-	fmt.Printf("My name is %s, I'm %d years old",name,age);
+	number:= 10;
+	switch number {
+	case 1:
+		fmt.Println("one");
+	case 2:
+		fmt.Println("Two");
+	default:
+		fmt.Println("Not 1 or 2");
+	}
 }
