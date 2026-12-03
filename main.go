@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func main() {
-	for i:=1;i<=10;i++{
-		fmt.Printf("No: %d\n",i);
-	}
+	var name string = "Name";
+	age:=63;
+	fmt.Printf("My name is %s, I'm %d years old",name,age);
 }
